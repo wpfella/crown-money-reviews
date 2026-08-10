@@ -197,6 +197,32 @@ h3 { font-size: clamp(1.3rem, 2.5vw, 1.7rem); }
   color: var(--gold);
 }
 
+.hero-stars {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+  margin-top: 1.3rem;
+}
+
+.hero-stars .stars {
+  color: var(--gold);
+  font-size: 1.35rem;
+  letter-spacing: 0.18em;
+  line-height: 1;
+  text-shadow: 0 0 20px rgba(242, 183, 46, 0.55);
+}
+
+.hero-stars .stars-label {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: rgba(230, 222, 238, 0.9);
+}
+
+@media (max-width: 480px) {
+  .hero-stars { flex-direction: column; gap: 0.3rem; }
+}
+
 .hero-sub {
   font-size: clamp(1.1rem, 2.2vw, 1.35rem);
   max-width: 680px;
